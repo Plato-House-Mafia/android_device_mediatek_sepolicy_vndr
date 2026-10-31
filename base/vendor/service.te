@@ -1,0 +1,15 @@
+type mtk_hal_mmlpq_service, protected_service, hal_service_type, service_manager_type;
+type mtk_hal_pq_service, protected_service, hal_service_type, service_manager_type;
+type mtk_hal_applist_service, protected_service, hal_service_type, service_manager_type;
+type mtk_hal_mmagent_service, protected_service, hal_service_type, service_manager_type;
+type mtk_hal_composer_ext_service, protected_service, hal_service_type, service_manager_type;
+type mtk_hal_videotelephony_service, protected_service, hal_service_type, service_manager_type;
+type mtk_hal_netdagent_service, protected_service, hal_service_type, service_manager_type;
+type mtk_hal_nvramagent_service, protected_service, hal_service_type, service_manager_type;
+type mtk_hal_mali_platform_default_service, hal_service_type, service_manager_type;
+type mtk_hal_em_service, protected_service, hal_service_type, service_manager_type;
+type mtk_hal_audio_service, protected_service, hal_service_type, service_manager_type;
+type mtk_hal_lbs_service, protected_service, hal_service_type, service_manager_type;
+type mtk_hal_gpuserv_service, protected_service, hal_service_type, service_manager_type;
+type hal_tee_service, protected_service, hal_service_type, service_manager_type;
+type mtk_hal_mms_service, hal_service_type, mtk_safe_service_manager_type, service_manager_type;
